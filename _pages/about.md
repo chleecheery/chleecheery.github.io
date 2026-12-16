@@ -1,56 +1,108 @@
 ---
 permalink: /
-title: "Academic Pages is a ready-to-fork GitHub Pages template for academic personal websites"
+title: "About"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. Incidentally, these same features make it a great template for anyone that needs to show off a professional template!
+<style>
+  .xp-card { display: flex; gap: 1.2em; align-items: flex-start; margin: 1.4em 0; }
+  .xp-card img { width: 300px; height: 160px; object-fit: cover; flex-shrink: 0; border-radius: 4px; border: 1px solid #e5e5e5; }
+  .xp-card .xp-body { font-size: 0.9em; line-height: 1.5; }
+  .xp-card .xp-title { font-weight: bold; }
+  .xp-card .xp-meta { color: #777; font-size: 0.92em; margin-bottom: 0.4em; }
+  .xp-card p { margin: 0; }
+  .news-item { margin: 0.2em 0 0.8em 0; font-size: 0.95em; }
+  @media (max-width: 700px) {
+    .xp-card { flex-direction: column; }
+    .xp-card img { width: 100%; height: auto; }
+  }
+</style>
 
- You can fork [this template](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and Markdown files, add your own PDFs and other content, and have your own site for free, with no ads!
+I am a researcher at the Korea Ocean Satellite Center of the [Korea Institute of Ocean Science and Technology](https://www.kiost.ac.kr/) (KIOST). This website collects my [research projects](/publications/) in computer vision for maritime applications.
 
-A data-driven personal website
-======
-Like many other Jekyll-based GitHub Pages templates, Academic Pages makes you separate the website's content from its form. The content & metadata of your website are in structured Markdown files, while various other files constitute the theme, specifying how to transform that content & metadata into HTML pages. You keep these various Markdown (.md), YAML (.yml), HTML, and CSS files in a public GitHub repository. Each time you commit and push an update to the repository, the [GitHub pages](https://pages.github.com/) service creates static HTML pages based on these files, which are hosted on GitHub's servers free of charge.
+My research interests mainly lie in maritime perception: ship detection in satellite imagery, monocular distance estimation, and visual odometry from shipborne cameras. I am also interested in learning from imperfect supervision, such as incomplete or point-level annotations.
 
-Many of the features of dynamic content management systems (like Wordpress) can be achieved in this fashion, using a fraction of the computational resources and with far less vulnerability to hacking and DDoSing. You can also modify the theme to your heart's content without touching the content of your site. If you get to a point where you've broken something in Jekyll/HTML/CSS beyond repair, your Markdown files describing your talks, publications, etc. are safe. You can rollback the changes or even delete the repository and start over - just be sure to save the Markdown files! You can also write scripts that process the structured data on the site, such as [this one](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb) that analyzes metadata in pages about talks to display [a map of every location you've given a talk](https://academicpages.github.io/talkmap.html).
+I obtained my master's degree in ICT Convergence Engineering from [Pusan National University](https://www.pusan.ac.kr/) (PNU) in 2026. My master's thesis was on the topic of "Defect Region Expansion for Ship Painting Segmentation under Incomplete Annotations". The thesis was supervised by [Prof. Jinsun Park](https://zzangjinsun.github.io/).
+I obtained my bachelor's degree in computer engineering from [Tongmyong University](https://www.tu.ac.kr/) in 2023.
 
-For those users that need more advanced functionality, the template also supports the following popular tools:
-- [MathJax](https://www.mathjax.org/) for mathematical equations
-- [Mermaid](https://mermaid.js.org/) for diagraming
-- [Plotly](https://plotly.com/javascript/) for plotting
+Before joining KIOST, I spent more than ten years in industry: first commissioning electrical systems on offshore drillships and commercial vessels at the DSME shipyard, including sea trials, and then developing machine vision inspection, robot control, and factory automation software. You can find some of that work [below](#before-kiost).
 
-Getting started
-======
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Fork [this template](https://github.com/academicpages/academicpages.github.io) by clicking the "Use this template" button in the top right. 
-1. Go to the repository's settings (rightmost item in the tabs that start with "Code", should be below "Unwatch"). Rename the repository "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and create content & metadata (see below -- also see [this set of diffs](https://archive.is/3TPas) showing what files were changed to set up [an example site](https://getorg-testacct.github.io) for a user with the username "getorg-testacct")
-1. Upload any files (like PDFs, .zip files, etc.) to the files/ directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.  
-1. Check status by going to the repository settings, in the "GitHub pages" section
+## News
 
-Site-wide configuration
-------
-The main configuration file for the site is in the base directory in [_config.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_config.yml), which defines the content in the sidebars and other site-wide features. You will need to replace the default variables with ones about yourself and your site's github repository. The configuration file for the top menu is in [_data/navigation.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_data/navigation.yml). For example, if you don't have a portfolio or blog posts, you can remove those items from that navigation.yml file to remove them from the header. 
+<!-- 날짜와 내용을 확인해서 고쳐 주세요. 새 소식은 맨 위에 추가하면 됩니다. -->
 
-Create content & metadata
-------
-For site content, there is one Markdown file for each type of content, which are stored in directories like _publications, _talks, _posts, _teaching, or _pages. For example, each talk is a Markdown file in the [_talks directory](https://github.com/academicpages/academicpages.github.io/tree/master/_talks). At the top of each Markdown file is structured data in YAML about the talk, which the theme will parse to do lots of cool stuff. The same structured data about a talk is used to generate the list of talks on the [Talks page](https://academicpages.github.io/talks), each [individual page](https://academicpages.github.io/talks/2012-03-01-talk-1) for specific talks, the talks section for the [CV page](https://academicpages.github.io/cv), and the [map of places you've given a talk](https://academicpages.github.io/talkmap.html) (if you run this [python file](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.py) or [Jupyter notebook](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb), which creates the HTML for the map based on the contents of the _talks directory).
+<div class="news-item"><b>Jan 2027</b> &nbsp; I will present our paper at MaCVi @ WACV 2027 in Orlando.</div>
+<div class="news-item"><b>Nov 2026</b> &nbsp; Our paper was accepted to MaCVi @ WACV 2027.</div>
+<div class="news-item"><b>Aug 2026</b> &nbsp; Received my M.S. degree from Pusan National University.</div>
+<div class="news-item"><b>Aug 2026</b> &nbsp; Our paper on SAM-based pseudo oriented bounding boxes for ship detection in KOMPSAT-3/3A imagery was published in the Korean Journal of Remote Sensing.</div>
 
-**Markdown generator**
+---
 
-The repository includes [a set of Jupyter notebooks](https://github.com/academicpages/academicpages.github.io/tree/master/markdown_generator
-) that converts a CSV containing structured data about talks or presentations into individual Markdown files that will be properly formatted for the Academic Pages template. The sample CSVs in that directory are the ones I used to create my own personal website at stuartgeiger.com. My usual workflow is that I keep a spreadsheet of my publications and talks, then run the code in these notebooks to generate the Markdown files, then commit and push them to the GitHub repository.
+## Before KIOST
 
-How to edit your site's GitHub repository
-------
-Many people use a git client to create files on their local computer and then push them to GitHub's servers. If you are not familiar with git, you can directly edit these configuration and Markdown files directly in the github.com interface. Navigate to a file (like [this one](https://github.com/academicpages/academicpages.github.io/blob/master/_talks/2012-03-01-talk-1.md) and click the pencil icon in the top right of the content preview (to the right of the "Raw | Blame | History" buttons). You can delete a file by clicking the trashcan icon to the right of the pencil icon. You can also create new files or upload files by navigating to a directory and clicking the "Create new file" or "Upload files" buttons. 
+<!-- 고객사 이름과 사진을 공개해도 되는지 확인한 뒤 올려 주세요. -->
 
-Example: editing a Markdown file for a talk
-![Editing a Markdown file for a talk](/images/editing-talk.png)
+<div class="xp-card">
+  <img src="/images/industry_can_inspection.jpg" alt="Cylindrical can inspection">
+  <div class="xp-body">
+    <div class="xp-title">Vision Inspection System for Cylindrical Cans</div>
+    <div class="xp-meta">CATE Co., Ltd. · 2021 – 2022</div>
+    <p>Developed the inspection software for an in-line system that checks the side, bottom, and opening of cylindrical cans. Designed a structured-light (grid pattern) imaging setup to reveal dents and scratches on glossy curved surfaces, which are hard to see under ordinary lighting.</p>
+  </div>
+</div>
 
-For more info
-------
-More info about configuring Academic Pages can be found in [the guide](https://academicpages.github.io/markdown/), the [growing wiki](https://github.com/academicpages/academicpages.github.io/wiki), and you can always [ask a question on GitHub](https://github.com/academicpages/academicpages.github.io/discussions). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful.
+<div class="xp-card">
+  <img src="/images/industry_ballstud_inspection.jpg" alt="Ball stud inspection">
+  <div class="xp-body">
+    <div class="xp-title">Multi-Camera Appearance Inspection of Automotive Ball Studs</div>
+    <div class="xp-meta">CATE Co., Ltd. · 2024</div>
+    <p>Retrofitted a parts-feeding machine with a four-camera inspection station and built the inspection software, from frame grabbing to pass/fail sorting and on-site lighting adjustment.</p>
+  </div>
+</div>
+
+<div class="xp-card">
+  <img src="/images/industry_seat_press_vision.jpg" alt="Seat serration bolt press vision">
+  <div class="xp-body">
+    <div class="xp-title">Vision Inspection for a Swivel-Seat Serration Bolt Press</div>
+    <div class="xp-meta">CATE Co., Ltd. · 2025</div>
+    <p>Developed vision inspection software integrated with the press PLC for an automotive seat production line.</p>
+  </div>
+</div>
+
+<div class="xp-card">
+  <img src="/images/industry_robot_spif.jpg" alt="Robot incremental forming">
+  <div class="xp-body">
+    <div class="xp-title">Robot Control Software for Incremental Sheet Forming</div>
+    <div class="xp-meta">CATE Co., Ltd., with Korea Institute of Materials Science · 2025</div>
+    <p>Developed software that generates tool paths from 3D models and drives an industrial robot to form metal sheets point by point (single-point incremental forming).</p>
+  </div>
+</div>
+
+<div class="xp-card">
+  <img src="/images/industry_cbt_chiller.jpg" alt="HVAC chiller CBT">
+  <div class="xp-body">
+    <div class="xp-title">Simulator-Based CBT for HVAC Chiller Training</div>
+    <div class="xp-meta">CATE Co., Ltd. · 2022</div>
+    <p>Developed computer-based training software for naval engineering education, reproducing the control panels and operating procedures of a screw water chiller (shown: the real control panels the simulator is based on).</p>
+  </div>
+</div>
+
+<div class="xp-card">
+  <div class="xp-body">
+    <div class="xp-title">Smart Factory MES and Equipment Software</div>
+    <div class="xp-meta">CATE Co., Ltd. · 2018 – 2025</div>
+    <p>Built and maintained manufacturing execution systems, line monitoring (POP), and machine-operation software for several manufacturing companies.</p>
+  </div>
+</div>
+
+<div class="xp-card">
+  <img src="/images/industry_offshore_commissioning.jpg" alt="Offshore drillship commissioning">
+  <div class="xp-body">
+    <div class="xp-title">Electrical Commissioning of Drillships and Commercial Vessels</div>
+    <div class="xp-meta">Geoyang Tech &amp; Geoje Jeil Marine (subcontractors to DSME, now Hanwha Ocean) · 2013 – 2017</div>
+    <p>Commissioned and tested shipboard electrical systems on newly built offshore drillships and commercial vessels at the Okpo shipyard in Geoje, from quayside tests to sea trials before delivery. Working on board these ships is where my interest in maritime systems began.</p>
+  </div>
+</div>
