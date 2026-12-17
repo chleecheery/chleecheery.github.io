@@ -28,7 +28,7 @@ My research interests mainly lie in maritime perception: ship detection in satel
 I obtained my master's degree in ICT Convergence Engineering from [Pusan National University](https://www.pusan.ac.kr/) (PNU) in 2026. My master's thesis was on the topic of "Defect Region Expansion for Ship Painting Segmentation under Incomplete Annotations". The thesis was supervised by [Prof. Jinsun Park](https://zzangjinsun.github.io/).
 I obtained my bachelor's degree in computer engineering from [Tongmyong University](https://www.tu.ac.kr/) in 2023.
 
-Before joining KIOST, I spent more than ten years in industry: first commissioning electrical systems on offshore drillships and commercial vessels at the DSME shipyard, including sea trials, and then developing machine vision inspection, robot control, and factory automation software. You can find some of that work [below](#before-kiost).
+Before joining KIOST, I spent more than ten years in industry: first commissioning electrical systems on offshore drillships and commercial vessels at the DSME shipyard, including sea trials, and then developing machine vision inspection, robot control, and factory automation software. You can find some of that work [below](#industry-experience).
 
 ## News
 
@@ -41,7 +41,7 @@ Before joining KIOST, I spent more than ten years in industry: first commissioni
 
 ---
 
-## Before KIOST
+## Industry Experience
 
 <!-- 고객사 이름과 사진을 공개해도 되는지 확인한 뒤 올려 주세요. -->
 
