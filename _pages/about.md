@@ -9,7 +9,7 @@ redirect_from:
 
 <style>
   .xp-card { display: flex; gap: 1.2em; align-items: flex-start; margin: 1.4em 0; }
-  .xp-card img { width: 300px; height: 160px; object-fit: cover; flex-shrink: 0; border-radius: 4px; border: 1px solid #e5e5e5; }
+  .xp-card img, .xp-card video { width: 300px; height: 160px; object-fit: cover; flex-shrink: 0; border-radius: 4px; border: 1px solid #e5e5e5; }
   .xp-card .xp-body { font-size: 0.9em; line-height: 1.5; }
   .xp-card .xp-title { font-weight: bold; }
   .xp-card .xp-meta { color: #777; font-size: 0.92em; margin-bottom: 0.4em; }
@@ -17,7 +17,7 @@ redirect_from:
   .news-item { margin: 0.2em 0 0.8em 0; font-size: 0.95em; }
   @media (max-width: 700px) {
     .xp-card { flex-direction: column; }
-    .xp-card img { width: 100%; height: auto; }
+    .xp-card img, .xp-card video { width: 100%; height: auto; }
   }
 </style>
 
@@ -73,11 +73,11 @@ Before joining KIOST, I spent more than ten years in industry: first commissioni
 </div>
 
 <div class="xp-card">
-  <img src="/images/industry_robot_spif.jpg" alt="Robot incremental forming">
+  <video src="/images/industry_robot_spif.mp4" poster="/images/industry_robot_spif.jpg" autoplay muted loop playsinline></video>
   <div class="xp-body">
     <div class="xp-title">Robot Control Software for Incremental Sheet Forming</div>
     <div class="xp-meta">CATE Co., Ltd., with Korea Institute of Materials Science · 2025</div>
-    <p>Developed software that generates tool paths from 3D models and drives an industrial robot to form metal sheets point by point (single-point incremental forming).</p>
+    <p>Developed software that generates tool paths from 3D models and drives an industrial robot to form metal sheets point by point (single-point incremental forming). The video shows the robot forming a part while the software tracks the tool path in real time.</p>
   </div>
 </div>
 
